@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "Problem2_Siemens/1.0.0": {
+        "runtime": {
+          "Problem2_Siemens.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Problem2_Siemens/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

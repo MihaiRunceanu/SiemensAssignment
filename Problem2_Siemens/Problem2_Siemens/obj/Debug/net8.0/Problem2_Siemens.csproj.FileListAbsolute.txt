@@ -1,0 +1,14 @@
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\bin\Debug\net8.0\Problem2_Siemens.exe
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\bin\Debug\net8.0\Problem2_Siemens.deps.json
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\bin\Debug\net8.0\Problem2_Siemens.runtimeconfig.json
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\bin\Debug\net8.0\Problem2_Siemens.dll
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\bin\Debug\net8.0\Problem2_Siemens.pdb
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\obj\Debug\net8.0\Problem2_Siemens.GeneratedMSBuildEditorConfig.editorconfig
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\obj\Debug\net8.0\Problem2_Siemens.AssemblyInfoInputs.cache
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\obj\Debug\net8.0\Problem2_Siemens.AssemblyInfo.cs
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\obj\Debug\net8.0\Problem2_Siemens.csproj.CoreCompileInputs.cache
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\obj\Debug\net8.0\Problem2_Siemens.dll
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\obj\Debug\net8.0\refint\Problem2_Siemens.dll
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\obj\Debug\net8.0\Problem2_Siemens.pdb
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\obj\Debug\net8.0\Problem2_Siemens.genruntimeconfig.cache
+C:\Siemens_Assignment\Problem2_Siemens\Problem2_Siemens\obj\Debug\net8.0\ref\Problem2_Siemens.dll
